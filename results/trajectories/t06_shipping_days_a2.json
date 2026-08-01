@@ -1,0 +1,54 @@
+{
+ "task_id": "t06_shipping_days",
+ "model": "claude-haiku-4-5",
+ "steps": [
+  {
+   "step": 0,
+   "stop_reason": "tool_use",
+   "text": "",
+   "tool_calls": [
+    {
+     "name": "search_docs",
+     "input": {
+      "query": "standard shipping business days"
+     }
+    }
+   ],
+   "input_tokens": 1006,
+   "output_tokens": 57,
+   "cost": 0.001291
+  },
+  {
+   "step": 1,
+   "stop_reason": "end_turn",
+   "text": "5",
+   "tool_calls": [],
+   "input_tokens": 1160,
+   "output_tokens": 4,
+   "cost": 0.00118
+  }
+ ],
+ "tool_calls": [
+  {
+   "name": "search_docs",
+   "args": {
+    "query": "standard shipping business days"
+   },
+   "valid": true,
+   "is_error": false,
+   "result": "[shipping.md] Standard shipping takes 5 business days. Express shipping takes 2 business days and costs an extra $15. Orders over $100 ship free.\n\n[shipping.md] # Shipping Policy\n\n[returns.md] Items may be returned within 30 days of delivery. The restocking fee is 10 percent of the item price. Digital goods are non-returnable."
+  }
+ ],
+ "final_answer": "5",
+ "stop_reason": "end_turn",
+ "total_input_tokens": 2166,
+ "total_output_tokens": 61,
+ "total_cost": 0.002471,
+ "wall_seconds": 1.576844750001328,
+ "n_steps": 2,
+ "n_tool_calls": 1,
+ "n_invalid_tool_calls": 0,
+ "error": "",
+ "attempt": 2,
+ "passed": true
+}

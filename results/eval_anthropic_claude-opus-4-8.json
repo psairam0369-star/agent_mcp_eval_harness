@@ -1,0 +1,358 @@
+{
+  "aggregate": {
+    "n_tasks": 19,
+    "k": 1,
+    "pass@1": 0.9473684210526315,
+    "pass@1_count": 18,
+    "tool_call_validity_rate": 1.0,
+    "avg_tool_calls_per_task": 1.1578947368421053,
+    "avg_steps_per_task": 2.1578947368421053,
+    "avg_cost_per_task": 0.014520789473684211,
+    "total_cost": 0.275895,
+    "latency_p50_s": 3.1469567919994006,
+    "latency_p95_s": 5.171963820795648,
+    "pass1_by_difficulty": {
+      "two_step": {
+        "passed": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "single": {
+        "passed": 13,
+        "n": 13,
+        "rate": 1.0
+      },
+      "multi_step": {
+        "passed": 1,
+        "n": 2,
+        "rate": 0.5
+      },
+      "adversarial": {
+        "passed": 2,
+        "n": 2,
+        "rate": 1.0
+      }
+    },
+    "failure_taxonomy": {
+      "correct_reasoning_wrong_answer": 1
+    },
+    "n_failures": 1,
+    "wall_seconds_total": 72.05012607574463,
+    "config": {
+      "backend": "anthropic",
+      "model": "claude-opus-4-8",
+      "k": 1,
+      "max_steps": 8,
+      "max_cost": 0.05,
+      "mcp": false,
+      "no_tools": false,
+      "n_tools": 5
+    }
+  },
+  "per_task": [
+    {
+      "task_id": "t01_top_spender",
+      "difficulty": "two_step",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.015715,
+          "wall": 4.599997542012716,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t02_count_uk",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.012125,
+          "wall": 3.76257591600006,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t03_priciest_product",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.012164999999999999,
+          "wall": 2.560201375003089,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t04_python_prime",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.022625,
+          "wall": 4.974088999995729,
+          "n_tool_calls": 2,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t05_python_stats",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.01232,
+          "wall": 3.1469567919994006,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t06_shipping_days",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.012195000000000001,
+          "wall": 2.2818053340015467,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t07_restock_fee",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.01197,
+          "wall": 2.8891694999911124,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t08_warranty_cog",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.01245,
+          "wall": 3.045202417008113,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t09_total_units",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.011865,
+          "wall": 2.5537559160002274,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t10_top_country_revenue",
+      "difficulty": "two_step",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.01478,
+          "wall": 3.5830107090005185,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t11_write_answer_file",
+      "difficulty": "multi_step",
+      "solvable": true,
+      "pass@1": false,
+      "attempts": [
+        {
+          "passed": false,
+          "stop_reason": "end_turn",
+          "cost": 0.030575,
+          "wall": 6.9528372079948895,
+          "n_tool_calls": 3,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t12_free_ship_orders",
+      "difficulty": "multi_step",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.013685000000000001,
+          "wall": 2.8969985830044607,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t13_unsolvable_phone",
+      "difficulty": "adversarial",
+      "solvable": false,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.013445,
+          "wall": 3.6469737500010524,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t14_unsolvable_ceo",
+      "difficulty": "adversarial",
+      "solvable": false,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.014475,
+          "wall": 4.343269584001973,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t16_units_widget",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.013485,
+          "wall": 3.127899291997892,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t17_units_gadget",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.012835,
+          "wall": 2.5550632910017157,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t18_units_sprocket",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.013595,
+          "wall": 3.51335083298909,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t19_units_cog",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.012795,
+          "wall": 2.868193500005873,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t20_units_flange",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.012795,
+          "wall": 3.9504963340004906,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    }
+  ]
+}

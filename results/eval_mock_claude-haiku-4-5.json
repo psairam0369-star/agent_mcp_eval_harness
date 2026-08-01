@@ -1,0 +1,356 @@
+{
+  "aggregate": {
+    "n_tasks": 19,
+    "k": 1,
+    "pass@1": 1.0,
+    "pass@1_count": 19,
+    "tool_call_validity_rate": 1.0,
+    "avg_tool_calls_per_task": 1.1578947368421053,
+    "avg_steps_per_task": 2.1578947368421053,
+    "avg_cost_per_task": 0.0,
+    "total_cost": 0.0,
+    "latency_p50_s": 0.0006012919911881909,
+    "latency_p95_s": 0.024040525000600617,
+    "pass1_by_difficulty": {
+      "two_step": {
+        "passed": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "single": {
+        "passed": 13,
+        "n": 13,
+        "rate": 1.0
+      },
+      "multi_step": {
+        "passed": 2,
+        "n": 2,
+        "rate": 1.0
+      },
+      "adversarial": {
+        "passed": 2,
+        "n": 2,
+        "rate": 1.0
+      }
+    },
+    "failure_taxonomy": {},
+    "n_failures": 0,
+    "wall_seconds_total": 4.997936248779297,
+    "config": {
+      "backend": "mock",
+      "model": "claude-haiku-4-5",
+      "k": 1,
+      "max_steps": 8,
+      "max_cost": 0.05,
+      "mcp": false,
+      "no_tools": false,
+      "n_tools": 5
+    }
+  },
+  "per_task": [
+    {
+      "task_id": "t01_top_spender",
+      "difficulty": "two_step",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.003544582999893464,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t02_count_uk",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.0005750409909524024,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t03_priciest_product",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.000580916996113956,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t04_python_prime",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.027712750001228414,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t05_python_stats",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.023632500000530854,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t06_shipping_days",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.0013726660108659416,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t07_restock_fee",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.0004628750029951334,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t08_warranty_cog",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.0004599170060828328,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t09_total_units",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.0006012919911881909,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t10_top_country_revenue",
+      "difficulty": "two_step",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.0006187499966472387,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t11_write_answer_file",
+      "difficulty": "multi_step",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.0013562090025516227,
+          "n_tool_calls": 3,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t12_free_ship_orders",
+      "difficulty": "multi_step",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.0008859160006977618,
+          "n_tool_calls": 2,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t13_unsolvable_phone",
+      "difficulty": "adversarial",
+      "solvable": false,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.0005180000007385388,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t14_unsolvable_ceo",
+      "difficulty": "adversarial",
+      "solvable": false,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.0006822909926995635,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t16_units_widget",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.0005176249978831038,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t17_units_gadget",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.00064337499497924,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t18_units_sprocket",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.0005729169934056699,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t19_units_cog",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.0005562500009546056,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    },
+    {
+      "task_id": "t20_units_flange",
+      "difficulty": "single",
+      "solvable": true,
+      "pass@1": true,
+      "attempts": [
+        {
+          "passed": true,
+          "stop_reason": "end_turn",
+          "cost": 0.0,
+          "wall": 0.0005546250031329691,
+          "n_tool_calls": 1,
+          "n_invalid": 0
+        }
+      ]
+    }
+  ]
+}

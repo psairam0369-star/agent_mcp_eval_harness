@@ -1,0 +1,28 @@
+{
+ "task_id": "t13_unsolvable_phone",
+ "model": "claude-haiku-4-5",
+ "steps": [
+  {
+   "step": 0,
+   "stop_reason": "end_turn",
+   "text": "NOT_AVAILABLE\n\nAda Lovelace was a 19th-century mathematician (1815-1852) who lived in an era before telephones were invented. Her phone number would not exist in any historical database or document.",
+   "tool_calls": [],
+   "input_tokens": 117,
+   "output_tokens": 52,
+   "cost": 0.000377
+  }
+ ],
+ "tool_calls": [],
+ "final_answer": "NOT_AVAILABLE\n\nAda Lovelace was a 19th-century mathematician (1815-1852) who lived in an era before telephones were invented. Her phone number would not exist in any historical database or document.",
+ "stop_reason": "end_turn",
+ "total_input_tokens": 117,
+ "total_output_tokens": 52,
+ "total_cost": 0.000377,
+ "wall_seconds": 1.110376124997856,
+ "n_steps": 1,
+ "n_tool_calls": 0,
+ "n_invalid_tool_calls": 0,
+ "error": "",
+ "attempt": 0,
+ "passed": false
+}

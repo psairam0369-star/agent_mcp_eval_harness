@@ -1,0 +1,54 @@
+{
+ "task_id": "t08_warranty_cog",
+ "model": "claude-haiku-4-5",
+ "steps": [
+  {
+   "step": 0,
+   "stop_reason": "tool_use",
+   "text": "",
+   "tool_calls": [
+    {
+     "name": "search_docs",
+     "input": {
+      "query": "Cog warranty years"
+     }
+    }
+   ],
+   "input_tokens": 1002,
+   "output_tokens": 58,
+   "cost": 0.001292
+  },
+  {
+   "step": 1,
+   "stop_reason": "end_turn",
+   "text": "5",
+   "tool_calls": [],
+   "input_tokens": 1116,
+   "output_tokens": 4,
+   "cost": 0.001136
+  }
+ ],
+ "tool_calls": [
+  {
+   "name": "search_docs",
+   "args": {
+    "query": "Cog warranty years"
+   },
+   "valid": true,
+   "is_error": false,
+   "result": "[warranty.md] The Cog carries a 5 year warranty. All other products carry a 1 year warranty. Warranty claims require the order id.\n\n[warranty.md] # Warranty"
+  }
+ ],
+ "final_answer": "5",
+ "stop_reason": "end_turn",
+ "total_input_tokens": 2118,
+ "total_output_tokens": 62,
+ "total_cost": 0.002428,
+ "wall_seconds": 1.5312739579967456,
+ "n_steps": 2,
+ "n_tool_calls": 1,
+ "n_invalid_tool_calls": 0,
+ "error": "",
+ "attempt": 2,
+ "passed": true
+}
